@@ -149,11 +149,11 @@
                 "id": 155220641,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T21:27:34Z",
-                "open_issues": 1236,
+                "last_commit": "2026-12-02T05:49:26Z",
+                "open_issues": 1235,
                 "owner": "huggingface",
                 "repo": "transformers",
-                "stars": 169437,
+                "stars": 169499,
                 "topics": [
                   "audio",
                   "deep-learning",
@@ -274,11 +274,11 @@
                 "id": 494232964,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-30T20:25:57Z",
-                "open_issues": 1432,
+                "last_commit": "2026-12-01T16:42:32Z",
+                "open_issues": 1441,
                 "owner": "Dao-AILab",
                 "repo": "flash-attention",
-                "stars": 25362,
+                "stars": 25375,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:57.034Z"
@@ -399,7 +399,7 @@
                 "open_issues": 15,
                 "owner": "EleutherAI",
                 "repo": "gpt-neo",
-                "stars": 8246,
+                "stars": 8247,
                 "topics": [
                   "gpt",
                   "gpt-2",
@@ -454,7 +454,7 @@
                 "open_issues": 214,
                 "owner": "meta-llama",
                 "repo": "llama3",
-                "stars": 29129,
+                "stars": 29127,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:57.034Z"
@@ -492,8 +492,8 @@
                 "id": 323651234,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T02:26:00Z",
-                "open_issues": 131,
+                "last_commit": "2026-12-02T01:33:43Z",
+                "open_issues": 71,
                 "owner": "EleutherAI",
                 "repo": "gpt-neox",
                 "stars": 7474,
@@ -564,7 +564,7 @@
                 "open_issues": 53,
                 "owner": "amazon-science",
                 "repo": "mm-cot",
-                "stars": 3982,
+                "stars": 3983,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:57.034Z"
@@ -760,11 +760,11 @@
                     "id": 250510075,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T18:23:29Z",
-                    "open_issues": 292,
+                    "last_commit": "2026-12-02T05:42:23Z",
+                    "open_issues": 277,
                     "owner": "huggingface",
                     "repo": "trl",
-                    "stars": 19868,
+                    "stars": 19887,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:12:57.034Z"
@@ -785,7 +785,7 @@
                     "open_issues": 102,
                     "owner": "CarperAI",
                     "repo": "trlx",
-                    "stars": 4755,
+                    "stars": 4756,
                     "topics": [
                       "machine-learning",
                       "pytorch",
@@ -810,7 +810,7 @@
                     "open_issues": 53,
                     "owner": "allenai",
                     "repo": "RL4LMs",
-                    "stars": 2399,
+                    "stars": 2400,
                     "topics": [
                       "dialogue-generation",
                       "language-modeling",
@@ -849,11 +849,11 @@
                 "id": 235860204,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T05:23:55Z",
-                "open_issues": 1594,
+                "last_commit": "2026-12-02T05:26:57Z",
+                "open_issues": 1595,
                 "owner": "deepspeedai",
                 "repo": "DeepSpeed",
-                "stars": 43380,
+                "stars": 43385,
                 "topics": [
                   "billion-parameters",
                   "compression",
@@ -888,7 +888,7 @@
                 "open_issues": 65,
                 "owner": "mosaicml",
                 "repo": "composer",
-                "stars": 5504,
+                "stars": 5505,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -931,10 +931,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-11-12T19:52:34Z",
-                "open_issues": 369,
+                "open_issues": 370,
                 "owner": "karpathy",
                 "repo": "nanoGPT",
-                "stars": 65228,
+                "stars": 65263,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:57.034Z"
@@ -951,7 +951,7 @@
             "open_issues": 83,
             "owner": "karpathy",
             "repo": "minGPT",
-            "stars": 25067,
+            "stars": 25072,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:57.034Z"
@@ -1070,11 +1070,11 @@
                 "id": 155220641,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T21:27:34Z",
-                "open_issues": 1236,
+                "last_commit": "2026-12-02T05:49:26Z",
+                "open_issues": 1235,
                 "owner": "huggingface",
                 "repo": "transformers",
-                "stars": 169437,
+                "stars": 169499,
                 "topics": [
                   "audio",
                   "deep-learning",
@@ -1187,7 +1187,7 @@
                 "open_issues": 1351,
                 "owner": "facebookresearch",
                 "repo": "fairseq",
-                "stars": 32207,
+                "stars": 32209,
                 "topics": [
                   "artificial-intelligence",
                   "python",
@@ -1208,11 +1208,11 @@
                 "id": 200722670,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T21:21:52Z",
-                "open_issues": 451,
+                "last_commit": "2026-12-02T04:01:10Z",
+                "open_issues": 440,
                 "owner": "NVIDIA-NeMo",
                 "repo": "Speech",
-                "stars": 18798,
+                "stars": 18805,
                 "topics": [
                   "asr",
                   "deeplearning",
@@ -1240,11 +1240,11 @@
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T21:27:42Z",
-                "open_issues": 2222,
+                "last_commit": "2026-12-02T05:24:01Z",
+                "open_issues": 2262,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18593,
+                "stars": 18605,
                 "topics": [
                   "large-language-models",
                   "model-para",
@@ -1293,10 +1293,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-30T14:37:14Z",
-                "open_issues": 134,
+                "open_issues": 135,
                 "owner": "lucidrains",
                 "repo": "x-transformers",
-                "stars": 5969,
+                "stars": 5967,
                 "topics": [
                   "artificial-intelligence",
                   "attention-mechanism",
@@ -1343,7 +1343,7 @@
                 "open_issues": 137,
                 "owner": "dbiir",
                 "repo": "UER-py",
-                "stars": 3117,
+                "stars": 3118,
                 "topics": [
                   "albert",
                   "bart",
@@ -1712,11 +1712,11 @@
                 "id": 612354784,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-30T21:26:26Z",
-                "open_issues": 2737,
+                "last_commit": "2026-12-02T05:16:00Z",
+                "open_issues": 2741,
                 "owner": "ggml-org",
                 "repo": "llama.cpp",
-                "stars": 136778,
+                "stars": 136975,
                 "topics": [
                   "ggml"
                 ]
@@ -1735,11 +1735,11 @@
                 "id": 601161044,
                 "language": "JavaScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T07:30:17Z",
-                "open_issues": 307,
+                "last_commit": "2026-12-02T01:24:26Z",
+                "open_issues": 309,
                 "owner": "huggingface",
                 "repo": "transformers.js",
-                "stars": 16461,
+                "stars": 16466,
                 "topics": [
                   "browser",
                   "javascript",
@@ -1765,7 +1765,7 @@
                 "open_issues": 133,
                 "owner": "antimatter15",
                 "repo": "alpaca.cpp",
-                "stars": 10094,
+                "stars": 10092,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:57.034Z"
@@ -1786,7 +1786,7 @@
                 "open_issues": 5,
                 "owner": "apple-aiml-research",
                 "repo": "ml-ane-transformers",
-                "stars": 2750,
+                "stars": 2751,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:57.034Z"
@@ -1860,7 +1860,7 @@
             "open_issues": 304,
             "owner": "jina-ai",
             "repo": "clip-as-service",
-            "stars": 12840,
+            "stars": 12841,
             "topics": [
               "bert",
               "bert-as-service",
@@ -2375,7 +2375,7 @@
                 "open_issues": 78,
                 "owner": "kaiyinzhou",
                 "repo": "BERT-NER",
-                "stars": 1275,
+                "stars": 1274,
                 "topics": [
                   "bert",
                   "conll-2003",
@@ -2949,7 +2949,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:28:07.926Z",
+    "last_updated": "2026-12-02T05:49:31.868Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of NLP resources focused on Transformer networks, attention mechanism, GPT, BERT, ChatGPT, LLMs, and transfer learning.",
@@ -2961,7 +2961,7 @@
       "open_issues": 3,
       "owner": "cedrickchee",
       "repo": "awesome-transformer-nlp",
-      "stars": 1150,
+      "stars": 1151,
       "topics": [
         "attention-mechanism",
         "awesome",
